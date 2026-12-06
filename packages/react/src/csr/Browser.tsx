@@ -1,0 +1,25 @@
+
+/* GENERATED FILE */
+import * as React from "react";
+import type { Icon } from "../lib/types";
+import IconBase from "../lib/IconBase";
+import weights from "../defs/Browser";
+
+
+/**
+ * @regular ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI1NiAyNTYiIGZpbGw9IiMwMDAiPjxyZWN0IHdpZHRoPSIyNTYiIGhlaWdodD0iMjU2IiBmaWxsPSIjRkZGIiByeD0iNDAiIHJ5PSI0MCIvPjxwYXRoIGQ9Ik0yMTYgNDBIMjR2MTc2aDIwOFY0MHptMCAxNnYzMkg0MFY1NnptMCAxNDRINDB2LTk2aDE3NnoiLz48L3N2Zz4=)
+ * @thin ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI1NiAyNTYiIGZpbGw9IiMwMDAiPjxyZWN0IHdpZHRoPSIyNTYiIGhlaWdodD0iMjU2IiBmaWxsPSIjRkZGIiByeD0iNDAiIHJ5PSI0MCIvPjxwYXRoIGQ9Ik0yMTYgNDRIMjh2MTY4aDIwMFY0NHpNNDAgNTJoMTgwdjQwSDM2VjUyem0xNzYgMTUySDM2VjEwMGgxODR2MTA0eiIvPjwvc3ZnPg==)
+ * @light ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI1NiAyNTYiIGZpbGw9IiMwMDAiPjxyZWN0IHdpZHRoPSIyNTYiIGhlaWdodD0iMjU2IiBmaWxsPSIjRkZGIiByeD0iNDAiIHJ5PSI0MCIvPjxwYXRoIGQ9Ik0yMTYgNDJIMjZ2MTcyaDIwNFY0MnpNNDAgNTRoMTc4djM2SDM4VjU0em0xNzYgMTQ4SDM4VjEwMmgxODB2MTAweiIvPjwvc3ZnPg==)
+ * @bold ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI1NiAyNTYiIGZpbGw9IiMwMDAiPjxyZWN0IHdpZHRoPSIyNTYiIGhlaWdodD0iMjU2IiBmaWxsPSIjRkZGIiByeD0iNDAiIHJ5PSI0MCIvPjxwYXRoIGQ9Ik0yMTYgMzZIMjB2MTg0aDIxNlYzNnptLTQgMjR2MjRINDRWNjB6TTQ0IDE5NnYtODhoMTY4djg4eiIvPjwvc3ZnPg==)
+ * @fill ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI1NiAyNTYiIGZpbGw9IiMwMDAiPjxyZWN0IHdpZHRoPSIyNTYiIGhlaWdodD0iMjU2IiBmaWxsPSIjRkZGIiByeD0iNDAiIHJ5PSI0MCIvPjxwYXRoIGQ9Ik0yMTYgNDBIMjR2MTc2aDIwOFY0MHptMCAxNnYzMkg0MFY1NnoiLz48L3N2Zz4=)
+ * @duotone ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI1NiAyNTYiIGZpbGw9IiMwMDAiPjxyZWN0IHdpZHRoPSIyNTYiIGhlaWdodD0iMjU2IiBmaWxsPSIjRkZGIiByeD0iNDAiIHJ5PSI0MCIvPjxwYXRoIGQ9Ik0yMjQgNTZ2NDBIMzJWNDhoMTkyeiIgb3BhY2l0eT0iLjIiLz48cGF0aCBkPSJNMjE2IDQwSDI0djE3NmgyMDhWNDB6bTAgMTZ2MzJINDBWNTZ6bTAgMTQ0SDQwdi05NmgxNzZ6Ii8+PC9zdmc+)
+ */
+const I: Icon = React.forwardRef((props, ref) => (
+  <IconBase ref={ref} {...props} weights={weights} />
+));
+
+I.displayName = "BrowserIcon";
+
+/** @deprecated Use BrowserIcon */
+export const Browser = I;
+export { I as BrowserIcon }

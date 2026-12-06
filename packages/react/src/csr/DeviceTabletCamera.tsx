@@ -1,0 +1,25 @@
+
+/* GENERATED FILE */
+import * as React from "react";
+import type { Icon } from "../lib/types";
+import IconBase from "../lib/IconBase";
+import weights from "../defs/DeviceTabletCamera";
+
+
+/**
+ * @regular ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI1NiAyNTYiIGZpbGw9IiMwMDAiPjxyZWN0IHdpZHRoPSIyNTYiIGhlaWdodD0iMjU2IiBmaWxsPSIjRkZGIiByeD0iNDAiIHJ5PSI0MCIvPjxwYXRoIGQ9Ik0xOTIgMjRINDB2MjA4aDE3NlYyNHptOCAxODR2OEg1NlY0MGgxNDR6TTExNy4yIDU3LjJoMjEuNnYyMS42aC0yMS42eiIvPjwvc3ZnPg==)
+ * @thin ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI1NiAyNTYiIGZpbGw9IiMwMDAiPjxyZWN0IHdpZHRoPSIyNTYiIGhlaWdodD0iMjU2IiBmaWxsPSIjRkZGIiByeD0iNDAiIHJ5PSI0MCIvPjxwYXRoIGQ9Ik0xOTIgMjhINDR2MjAwaDE2OFYyOHptMTIgMTgwdjEySDUyVjM2aDE1MnpNMTIwLjggNjAuOGgxNC40djE0LjRoLTE0LjR6Ii8+PC9zdmc+)
+ * @light ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI1NiAyNTYiIGZpbGw9IiMwMDAiPjxyZWN0IHdpZHRoPSIyNTYiIGhlaWdodD0iMjU2IiBmaWxsPSIjRkZGIiByeD0iNDAiIHJ5PSI0MCIvPjxwYXRoIGQ9Ik0xOTIgMjZINDJ2MjA0aDE3MlYyNnptMTAgMTgydjEwSDU0VjM4aDE0OHpNMTE5IDU5aDE4djE4aC0xOHoiLz48L3N2Zz4=)
+ * @bold ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI1NiAyNTYiIGZpbGw9IiMwMDAiPjxyZWN0IHdpZHRoPSIyNTYiIGhlaWdodD0iMjU2IiBmaWxsPSIjRkZGIiByeD0iNDAiIHJ5PSI0MCIvPjxwYXRoIGQ9Ik0xOTIgMjBIMzZ2MjE2aDE4NFYyMHptNCAxODh2NEg2MFY0NGgxMzZ6TTExMy42IDYxLjZoMjguOHYyOC44aC0yOC44eiIvPjwvc3ZnPg==)
+ * @fill ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI1NiAyNTYiIGZpbGw9IiMwMDAiPjxyZWN0IHdpZHRoPSIyNTYiIGhlaWdodD0iMjU2IiBmaWxsPSIjRkZGIiByeD0iNDAiIHJ5PSI0MCIvPjxwYXRoIGQ9Ik0xOTIgMjRINDB2MjA4aDE3NlYyNHptLTc0LjggMzMuMmgyMS42djIxLjZoLTIxLjZ6Ii8+PC9zdmc+)
+ * @duotone ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI1NiAyNTYiIGZpbGw9IiMwMDAiPjxyZWN0IHdpZHRoPSIyNTYiIGhlaWdodD0iMjU2IiBmaWxsPSIjRkZGIiByeD0iNDAiIHJ5PSI0MCIvPjxwYXRoIGQ9Ik0yMDggNDh2MTc2SDQ4VjMyaDE2MHoiIG9wYWNpdHk9Ii4yIi8+PHBhdGggZD0iTTE5MiAyNEg0MHYyMDhoMTc2VjI0em04IDE4NHY4SDU2VjQwaDE0NHpNMTE3LjIgNTcuMmgyMS42djIxLjZoLTIxLjZ6Ii8+PC9zdmc+)
+ */
+const I: Icon = React.forwardRef((props, ref) => (
+  <IconBase ref={ref} {...props} weights={weights} />
+));
+
+I.displayName = "DeviceTabletCameraIcon";
+
+/** @deprecated Use DeviceTabletCameraIcon */
+export const DeviceTabletCamera = I;
+export { I as DeviceTabletCameraIcon }

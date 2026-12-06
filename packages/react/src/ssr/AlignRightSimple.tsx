@@ -1,0 +1,25 @@
+
+/* GENERATED FILE */
+import * as React from "react";
+import type { Icon } from "../lib/types";
+import SSRBase from "../lib/SSRBase";
+import weights from "../defs/AlignRightSimple";
+
+
+/**
+ * @regular ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI1NiAyNTYiIGZpbGw9IiMwMDAiPjxyZWN0IHdpZHRoPSIyNTYiIGhlaWdodD0iMjU2IiBmaWxsPSIjRkZGIiByeD0iNDAiIHJ5PSI0MCIvPjxwYXRoIGQ9Ik0yMzIgNTZ2MTUyaC0xNlY0OGgxNnptLTMyIDQwdjgwSDE2VjgwaDE4NHptLTE2IDBIMzJ2NjRoMTUyeiIvPjwvc3ZnPg==)
+ * @thin ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI1NiAyNTYiIGZpbGw9IiMwMDAiPjxyZWN0IHdpZHRoPSIyNTYiIGhlaWdodD0iMjU2IiBmaWxsPSIjRkZGIiByeD0iNDAiIHJ5PSI0MCIvPjxwYXRoIGQ9Ik0yMjggNTZ2MTQ4aC04VjUyaDh6bS0zMiA0MHY3NkgyMFY4NGgxNzZ6bS04IDB2LTRIMjh2NzJoMTYweiIvPjwvc3ZnPg==)
+ * @light ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI1NiAyNTYiIGZpbGw9IiMwMDAiPjxyZWN0IHdpZHRoPSIyNTYiIGhlaWdodD0iMjU2IiBmaWxsPSIjRkZGIiByeD0iNDAiIHJ5PSI0MCIvPjxwYXRoIGQ9Ik0yMzAgNTZ2MTUwaC0xMlY1MGgxMnptLTMyIDQwdjc4SDE4VjgyaDE4MHptLTEyIDB2LTJIMzB2NjhoMTU2eiIvPjwvc3ZnPg==)
+ * @bold ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI1NiAyNTYiIGZpbGw9IiMwMDAiPjxyZWN0IHdpZHRoPSIyNTYiIGhlaWdodD0iMjU2IiBmaWxsPSIjRkZGIiByeD0iNDAiIHJ5PSI0MCIvPjxwYXRoIGQ9Ik0yMzYgNTZ2MTU2aC0yNFY0NGgyNHptLTQwIDQwdjg0SDEyVjc2aDE4NHptLTI0IDRIMzZ2NTZoMTM2eiIvPjwvc3ZnPg==)
+ * @fill ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI1NiAyNTYiIGZpbGw9IiMwMDAiPjxyZWN0IHdpZHRoPSIyNTYiIGhlaWdodD0iMjU2IiBmaWxsPSIjRkZGIiByeD0iNDAiIHJ5PSI0MCIvPjxwYXRoIGQ9Ik0yMzIgNTZ2MTUyaC0xNlY0OGgxNnptLTQ4IDI0SDE2djk2aDE4NFY4MHoiLz48L3N2Zz4=)
+ * @duotone ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI1NiAyNTYiIGZpbGw9IiMwMDAiPjxyZWN0IHdpZHRoPSIyNTYiIGhlaWdodD0iMjU2IiBmaWxsPSIjRkZGIiByeD0iNDAiIHJ5PSI0MCIvPjxwYXRoIGQ9Ik0xOTIgOTZ2NzJIMjRWODhoMTY4eiIgb3BhY2l0eT0iLjIiLz48cGF0aCBkPSJNMjMyIDU2djE1MmgtMTZWNDhoMTZ6bS0zMiA0MHY4MEgxNlY4MGgxODR6bS0xNiAwSDMydjY0aDE1MnoiLz48L3N2Zz4=)
+ */
+const I: Icon = React.forwardRef((props, ref) => (
+  <SSRBase ref={ref} {...props} weights={weights} />
+));
+
+I.displayName = "AlignRightSimpleIcon";
+
+/** @deprecated Use AlignRightSimpleIcon */
+export const AlignRightSimple = I;
+export { I as AlignRightSimpleIcon }

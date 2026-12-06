@@ -1,0 +1,8 @@
+/* GENERATED FILE */
+import * as React from "react";
+import type { ReactElement } from "react";
+import { IconWeight } from "../lib";
+
+export default new Map<IconWeight, ReactElement>([
+["bold", <><path d="M80 108v12H16V96h64zm-12 28H16v24h64v-24zm0 40H16v24h64v-24zm80-40H96v24h64v-24zm0 40H96v24h64v-24zm40-96h52V56h-64v24zm40 16h-52v24h64V96zm0 40h-52v24h64v-24zm0 40h-52v24h64v-24z"/></>],["duotone", <><path d="M232 64v128H24V64z" opacity=".2"/><path d="M80 96v8H16V88h64zm-8 24H16v16h64v-16zm0 32H16v16h64v-16zm0 32H16v16h64v-16zm80-64H96v16h64v-16zm0 32H96v16h64v-16zm0 32H96v16h64v-16zm80-96h-56v16h64V88zm-48-16h56V56h-64v16zm48 48h-56v16h64v-16zm0 32h-56v16h64v-16zm0 32h-56v16h64v-16z"/></>],["fill", <><path d="M80 96v8H16V88h64zm72 24H96v16h64v-16zm32-48h56V56h-64v16zM72 120H16v80h64v-80zm160-32h-56v112h64V88zm-80 64H96v48h64v-48z"/></>],["light", <><path d="M78 96v6H18V90h60zm-6 26H18v12h60v-12zm0 32H18v12h60v-12zm0 32H18v12h60v-12zm80-64H98v12h60v-12zm0 32H98v12h60v-12zm0 32H98v12h60v-12zm80-96h-54v12h60V90zm-48-20h54V58h-60v12zm48 52h-54v12h60v-12zm0 32h-54v12h60v-12zm0 32h-54v12h60v-12z"/></>],["regular", <><path d="M80 96v8H16V88h64zm-8 24H16v16h64v-16zm0 32H16v16h64v-16zm0 32H16v16h64v-16zm80-64H96v16h64v-16zm0 32H96v16h64v-16zm0 32H96v16h64v-16zm80-96h-56v16h64V88zm-48-16h56V56h-64v16zm48 48h-56v16h64v-16zm0 32h-56v16h64v-16zm0 32h-56v16h64v-16z"/></>],["thin", <><path d="M76 96v4H20v-8h56zm-4 28H20v8h56v-8zm0 32H20v8h56v-8zm0 32H20v8h56v-8zm80-64h-52v8h56v-8zm0 32h-52v8h56v-8zm0 32h-52v8h56v-8zm80-96h-52v8h56v-8zm-48-24h52v-8h-56v8zm48 56h-52v8h56v-8zm0 32h-52v8h56v-8zm0 32h-52v8h56v-8z"/></>]
+]);

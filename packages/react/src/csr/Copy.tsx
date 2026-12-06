@@ -1,0 +1,25 @@
+
+/* GENERATED FILE */
+import * as React from "react";
+import type { Icon } from "../lib/types";
+import IconBase from "../lib/IconBase";
+import weights from "../defs/Copy";
+
+
+/**
+ * @regular ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI1NiAyNTYiIGZpbGw9IiMwMDAiPjxyZWN0IHdpZHRoPSIyNTYiIGhlaWdodD0iMjU2IiBmaWxsPSIjRkZGIiByeD0iNDAiIHJ5PSI0MCIvPjxwYXRoIGQ9Ik0yMTYgMzJIODB2NDhIMzJ2MTQ0aDE0NHYtNDhoNDhWMzJ6bS01NiAxNzZINDhWOTZoMTEyem00OC00OGgtMzJWODBIOTZWNDhoMTEyeiIvPjwvc3ZnPg==)
+ * @thin ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI1NiAyNTYiIGZpbGw9IiMwMDAiPjxyZWN0IHdpZHRoPSIyNTYiIGhlaWdodD0iMjU2IiBmaWxsPSIjRkZGIiByeD0iNDAiIHJ5PSI0MCIvPjxwYXRoIGQ9Ik0yMTYgMzZIODR2NDhIMzZ2MTM2aDEzNnYtNDhoNDhWMzZ6bS01MiAxNzZINDRWOTJoMTIwem00OC00OGgtNDBWODRIOTJWNDRoMTIweiIvPjwvc3ZnPg==)
+ * @light ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI1NiAyNTYiIGZpbGw9IiMwMDAiPjxyZWN0IHdpZHRoPSIyNTYiIGhlaWdodD0iMjU2IiBmaWxsPSIjRkZGIiByeD0iNDAiIHJ5PSI0MCIvPjxwYXRoIGQ9Ik0yMTYgMzRIODJ2NDhIMzR2MTQwaDE0MHYtNDhoNDhWMzR6bS01NCAxNzZINDZWOTRoMTE2em00OC00OGgtMzZWODJIOTRWNDZoMTE2eiIvPjwvc3ZnPg==)
+ * @bold ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI1NiAyNTYiIGZpbGw9IiMwMDAiPjxyZWN0IHdpZHRoPSIyNTYiIGhlaWdodD0iMjU2IiBmaWxsPSIjRkZGIiByeD0iNDAiIHJ5PSI0MCIvPjxwYXRoIGQ9Ik0yMTYgMjhINzZ2NDhIMjh2MTUyaDE1MnYtNDhoNDhWMjh6bS02MCAxNzZINTJWMTAwaDEwNHptNDgtNDhoLTI0Vjc2aC04MFY1MmgxMDR6Ii8+PC9zdmc+)
+ * @fill ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI1NiAyNTYiIGZpbGw9IiMwMDAiPjxyZWN0IHdpZHRoPSIyNTYiIGhlaWdodD0iMjU2IiBmaWxsPSIjRkZGIiByeD0iNDAiIHJ5PSI0MCIvPjxwYXRoIGQ9Ik0yMTYgMzJIODB2NDhIMzJ2MTQ0aDE0NHYtNDhoNDhWMzJ6bS04IDEyOGgtMzJWODBIOTZWNDhoMTEyeiIvPjwvc3ZnPg==)
+ * @duotone ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI1NiAyNTYiIGZpbGw9IiMwMDAiPjxyZWN0IHdpZHRoPSIyNTYiIGhlaWdodD0iMjU2IiBmaWxsPSIjRkZGIiByeD0iNDAiIHJ5PSI0MCIvPjxwYXRoIGQ9Ik0yMTYgNDB2MTI4aC00OFY4OEg4OFY0MHoiIG9wYWNpdHk9Ii4yIi8+PHBhdGggZD0iTTIxNiAzMkg4MHY0OEgzMnYxNDRoMTQ0di00OGg0OFYzMnptLTU2IDE3Nkg0OFY5NmgxMTJ6bTQ4LTQ4aC0zMlY4MEg5NlY0OGgxMTJ6Ii8+PC9zdmc+)
+ */
+const I: Icon = React.forwardRef((props, ref) => (
+  <IconBase ref={ref} {...props} weights={weights} />
+));
+
+I.displayName = "CopyIcon";
+
+/** @deprecated Use CopyIcon */
+export const Copy = I;
+export { I as CopyIcon }

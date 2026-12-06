@@ -1,0 +1,25 @@
+
+/* GENERATED FILE */
+import * as React from "react";
+import type { Icon } from "../lib/types";
+import SSRBase from "../lib/SSRBase";
+import weights from "../defs/NumberSeven";
+
+
+/**
+ * @regular ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI1NiAyNTYiIGZpbGw9IiMwMDAiPjxyZWN0IHdpZHRoPSIyNTYiIGhlaWdodD0iMjU2IiBmaWxsPSIjRkZGIiByeD0iNDAiIHJ5PSI0MCIvPjxwYXRoIGQ9Im0xNzUuNjYgNTAuMy00OCAxNjAtMi40OCA3LjYxLTE0Ljk2LTQuNSAyLjEyLTcuNzFMMTU3LjI1IDU2SDgwVjQwaDk4Ljc1eiIvPjwvc3ZnPg==)
+ * @thin ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI1NiAyNTYiIGZpbGw9IiMwMDAiPjxyZWN0IHdpZHRoPSIyNTYiIGhlaWdodD0iMjU2IiBmaWxsPSIjRkZGIiByeD0iNDAiIHJ5PSI0MCIvPjxwYXRoIGQ9Im0xNzEuODMgNDkuMTUtNDggMTYwLS44NiAyLjg1aC0zLjU2bC0uNTYtLjE3LTMuODUtMS4xNSAxLjE3LTMuODVMMTYyLjYyIDUySDg0di04aDg5LjM4eiIvPjwvc3ZnPg==)
+ * @light ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI1NiAyNTYiIGZpbGw9IiMwMDAiPjxyZWN0IHdpZHRoPSIyNTYiIGhlaWdodD0iMjU2IiBmaWxsPSIjRkZGIiByeD0iNDAiIHJ5PSI0MCIvPjxwYXRoIGQ9Im0xNzMuNzUgNDkuNzItNDggMTYwLTEuNzMgNS43NS0xMS41LTMuNDUgMS43My01Ljc1TDE1OS45NCA1NEg4MlY0Mmg5NC4wNnoiLz48L3N2Zz4=)
+ * @bold ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI1NiAyNTYiIGZpbGw9IiMwMDAiPjxyZWN0IHdpZHRoPSIyNTYiIGhlaWdodD0iMjU2IiBmaWxsPSIjRkZGIiByeD0iNDAiIHJ5PSI0MCIvPjxwYXRoIGQ9Im0xNzkuNDkgNTEuNDUtNDggMTYwLTIuNTcgOC41NWgtMTAuNjhsLTEuNjktLjUxLTExLjQ1LTMuNDggMy40NS0xMS40NkwxNTEuODcgNjBINzZWMzZoMTA4LjEzeiIvPjwvc3ZnPg==)
+ * @fill ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI1NiAyNTYiIGZpbGw9IiMwMDAiPjxyZWN0IHdpZHRoPSIyNTYiIGhlaWdodD0iMjU2IiBmaWxsPSIjRkZGIiByeD0iNDAiIHJ5PSI0MCIvPjxwYXRoIGQ9Ik0yMDAgMjRINDB2MjA4aDE3NlYyNHptLTMyLjQ3IDUwLjY5LTQwIDExMi0yLjQ1IDcuNjEtMTUuNTQtNS41NCAyLjkzLTcuNDVMMTQ4LjY1IDgwSDg4VjY0aDcybDExLjM0LjAxeiIvPjwvc3ZnPg==)
+ * @duotone ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI1NiAyNTYiIGZpbGw9IiMwMDAiPjxyZWN0IHdpZHRoPSIyNTYiIGhlaWdodD0iMjU2IiBmaWxsPSIjRkZGIiByeD0iNDAiIHJ5PSI0MCIvPjxwYXRoIGQ9Ik0yMTYgNDB2MTkySDQwVjI0aDE3NnoiIG9wYWNpdHk9Ii4yIi8+PHBhdGggZD0ibTE3NS42NiA1MC4zLTQ4IDE2MC0yLjQ4IDcuNjEtMTQuOTYtNC41IDIuMTItNy43MUwxNTcuMjUgNTZIODBWNDBoOTguNzV6Ii8+PC9zdmc+)
+ */
+const I: Icon = React.forwardRef((props, ref) => (
+  <SSRBase ref={ref} {...props} weights={weights} />
+));
+
+I.displayName = "NumberSevenIcon";
+
+/** @deprecated Use NumberSevenIcon */
+export const NumberSeven = I;
+export { I as NumberSevenIcon }

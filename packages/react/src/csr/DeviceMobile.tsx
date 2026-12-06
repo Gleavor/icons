@@ -1,0 +1,25 @@
+
+/* GENERATED FILE */
+import * as React from "react";
+import type { Icon } from "../lib/types";
+import IconBase from "../lib/IconBase";
+import weights from "../defs/DeviceMobile";
+
+
+/**
+ * @regular ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI1NiAyNTYiIGZpbGw9IiMwMDAiPjxyZWN0IHdpZHRoPSIyNTYiIGhlaWdodD0iMjU2IiBmaWxsPSIjRkZGIiByeD0iNDAiIHJ5PSI0MCIvPjxwYXRoIGQ9Ik0xNzYgMTZINTZ2MjI0aDE0NFYxNnpNNzIgNjRoMTEydjEyOEg3MnptOC0zMmgxMDR2MTZINzJWMzJ6bTk2IDE5Mkg3MnYtMTZoMTEydjE2eiIvPjwvc3ZnPg==)
+ * @thin ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI1NiAyNTYiIGZpbGw9IiMwMDAiPjxyZWN0IHdpZHRoPSIyNTYiIGhlaWdodD0iMjU2IiBmaWxsPSIjRkZGIiByeD0iNDAiIHJ5PSI0MCIvPjxwYXRoIGQ9Ik0xNzYgMjBINjB2MjE2aDEzNlYyMHpNNjggNjBoMTIwdjEzNkg2OHptMTItMzJoMTA4djI0SDY4VjI4em05NiAyMDBINjh2LTI0aDEyMHYyNHoiLz48L3N2Zz4=)
+ * @light ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI1NiAyNTYiIGZpbGw9IiMwMDAiPjxyZWN0IHdpZHRoPSIyNTYiIGhlaWdodD0iMjU2IiBmaWxsPSIjRkZGIiByeD0iNDAiIHJ5PSI0MCIvPjxwYXRoIGQ9Ik0xNzYgMThINTh2MjIwaDE0MFYxOHpNNzAgNjJoMTE2djEzMkg3MHptMTAtMzJoMTA2djIwSDcwVjMwem05NiAxOTZINzB2LTIwaDExNnYyMHoiLz48L3N2Zz4=)
+ * @bold ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI1NiAyNTYiIGZpbGw9IiMwMDAiPjxyZWN0IHdpZHRoPSIyNTYiIGhlaWdodD0iMjU2IiBmaWxsPSIjRkZGIiByeD0iNDAiIHJ5PSI0MCIvPjxwYXRoIGQ9Ik0xNzYgMTJINTJ2MjMyaDE1MlYxMnpNNzYgNzZoMTA0djEwNEg3NnptNC00MGgxMDB2MTZINzZWMzZ6bTk2IDE4NEg3NnYtMTZoMTA0djE2eiIvPjwvc3ZnPg==)
+ * @fill ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI1NiAyNTYiIGZpbGw9IiMwMDAiPjxyZWN0IHdpZHRoPSIyNTYiIGhlaWdodD0iMjU2IiBmaWxsPSIjRkZGIiByeD0iNDAiIHJ5PSI0MCIvPjxwYXRoIGQ9Ik0xNzYgMTZINTZ2MjI0aDE0NFYxNnpNODAgMzJoMTA0djE2SDcyVjMyem05NiAxOTJINzJ2LTE2aDExMnYxNnoiLz48L3N2Zz4=)
+ * @duotone ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI1NiAyNTYiIGZpbGw9IiMwMDAiPjxyZWN0IHdpZHRoPSIyNTYiIGhlaWdodD0iMjU2IiBmaWxsPSIjRkZGIiByeD0iNDAiIHJ5PSI0MCIvPjxwYXRoIGQ9Ik0xOTIgNTZ2MTQ0SDY0VjU2eiIgb3BhY2l0eT0iLjIiLz48cGF0aCBkPSJNMTc2IDE2SDU2djIyNGgxNDRWMTZ6TTcyIDY0aDExMnYxMjhINzJ6bTgtMzJoMTA0djE2SDcyVjMyem05NiAxOTJINzJ2LTE2aDExMnYxNnoiLz48L3N2Zz4=)
+ */
+const I: Icon = React.forwardRef((props, ref) => (
+  <IconBase ref={ref} {...props} weights={weights} />
+));
+
+I.displayName = "DeviceMobileIcon";
+
+/** @deprecated Use DeviceMobileIcon */
+export const DeviceMobile = I;
+export { I as DeviceMobileIcon }

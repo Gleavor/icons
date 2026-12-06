@@ -1,0 +1,25 @@
+
+/* GENERATED FILE */
+import * as React from "react";
+import type { Icon } from "../lib/types";
+import IconBase from "../lib/IconBase";
+import weights from "../defs/DotsThreeVertical";
+
+
+/**
+ * @regular ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI1NiAyNTYiIGZpbGw9IiMwMDAiPjxyZWN0IHdpZHRoPSIyNTYiIGhlaWdodD0iMjU2IiBmaWxsPSIjRkZGIiByeD0iNDAiIHJ5PSI0MCIvPjxwYXRoIGQ9Ik0xMTcuMiAxMTcuMmgyMS42djIxLjZoLTIxLjZ6bTAtNDYuNGgyMS42VjQ5LjJoLTIxLjZ6bTAgMTM2aDIxLjZ2LTIxLjZoLTIxLjZ6Ii8+PC9zdmc+)
+ * @thin ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI1NiAyNTYiIGZpbGw9IiMwMDAiPjxyZWN0IHdpZHRoPSIyNTYiIGhlaWdodD0iMjU2IiBmaWxsPSIjRkZGIiByeD0iNDAiIHJ5PSI0MCIvPjxwYXRoIGQ9Ik0xMjAuOCA1Mi44aDE0LjR2MTQuNGgtMTQuNHptMCA4Mi40aDE0LjR2LTE0LjRoLTE0LjR6bTAgNjhoMTQuNHYtMTQuNGgtMTQuNHoiLz48L3N2Zz4=)
+ * @light ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI1NiAyNTYiIGZpbGw9IiMwMDAiPjxyZWN0IHdpZHRoPSIyNTYiIGhlaWdodD0iMjU2IiBmaWxsPSIjRkZGIiByeD0iNDAiIHJ5PSI0MCIvPjxwYXRoIGQ9Ik0xMTkgNTFoMTh2MThoLTE4em0wIDg2aDE4di0xOGgtMTh6bTAgNjhoMTh2LTE4aC0xOHoiLz48L3N2Zz4=)
+ * @bold ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI1NiAyNTYiIGZpbGw9IiMwMDAiPjxyZWN0IHdpZHRoPSIyNTYiIGhlaWdodD0iMjU2IiBmaWxsPSIjRkZGIiByeD0iNDAiIHJ5PSI0MCIvPjxwYXRoIGQ9Ik0xMTMuNiA0NS42aDI4Ljh2MjguOGgtMjguOHptMCA5Ni44aDI4Ljh2LTI4LjhoLTI4Ljh6bTAgNjhoMjguOHYtMjguOGgtMjguOHoiLz48L3N2Zz4=)
+ * @fill ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI1NiAyNTYiIGZpbGw9IiMwMDAiPjxyZWN0IHdpZHRoPSIyNTYiIGhlaWdodD0iMjU2IiBmaWxsPSIjRkZGIiByeD0iNDAiIHJ5PSI0MCIvPjxwYXRoIGQ9Ik0xNjAgMTZIODB2MjI0aDk2VjE2em0tNDIuOCAxNjkuMmgyMS42djIxLjZoLTIxLjZ6bTAtNjhoMjEuNnYyMS42aC0yMS42em0wLTY4aDIxLjZ2MjEuNmgtMjEuNnoiLz48L3N2Zz4=)
+ * @duotone ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI1NiAyNTYiIGZpbGw9IiMwMDAiPjxyZWN0IHdpZHRoPSIyNTYiIGhlaWdodD0iMjU2IiBmaWxsPSIjRkZGIiByeD0iNDAiIHJ5PSI0MCIvPjxwYXRoIGQ9Ik0xNzYgMzJ2MjA4SDgwVjE2aDk2eiIgb3BhY2l0eT0iLjIiLz48cGF0aCBkPSJNMTE3LjIgMTE3LjJoMjEuNnYyMS42aC0yMS42em0wLTQ2LjRoMjEuNlY0OS4yaC0yMS42em0wIDEzNmgyMS42di0yMS42aC0yMS42eiIvPjwvc3ZnPg==)
+ */
+const I: Icon = React.forwardRef((props, ref) => (
+  <IconBase ref={ref} {...props} weights={weights} />
+));
+
+I.displayName = "DotsThreeVerticalIcon";
+
+/** @deprecated Use DotsThreeVerticalIcon */
+export const DotsThreeVertical = I;
+export { I as DotsThreeVerticalIcon }

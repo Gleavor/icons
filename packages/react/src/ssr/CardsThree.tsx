@@ -1,0 +1,25 @@
+
+/* GENERATED FILE */
+import * as React from "react";
+import type { Icon } from "../lib/types";
+import SSRBase from "../lib/SSRBase";
+import weights from "../defs/CardsThree";
+
+
+/**
+ * @regular ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI1NiAyNTYiIGZpbGw9IiMwMDAiPjxyZWN0IHdpZHRoPSIyNTYiIGhlaWdodD0iMjU2IiBmaWxsPSIjRkZGIiByeD0iNDAiIHJ5PSI0MCIvPjxwYXRoIGQ9Ik0yMDggODhIMzJ2MTI4aDE5MlY4OHptMCAxMTJINDh2LTk2aDE2MHpNNDggNjR2LThoMTYwdjE2SDQ4em0xNi0zMnYtOGgxMjh2MTZINjR6Ii8+PC9zdmc+)
+ * @thin ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI1NiAyNTYiIGZpbGw9IiMwMDAiPjxyZWN0IHdpZHRoPSIyNTYiIGhlaWdodD0iMjU2IiBmaWxsPSIjRkZGIiByeD0iNDAiIHJ5PSI0MCIvPjxwYXRoIGQ9Ik0yMDggOTJIMzZ2MTIwaDE4NFY5MnptNCAxMDh2NEg0NFYxMDBoMTY4ek01MiA2NHYtNGgxNTJ2OEg1MnptMTYtMzJ2LTRoMTIwdjhINjh6Ii8+PC9zdmc+)
+ * @light ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI1NiAyNTYiIGZpbGw9IiMwMDAiPjxyZWN0IHdpZHRoPSIyNTYiIGhlaWdodD0iMjU2IiBmaWxsPSIjRkZGIiByeD0iNDAiIHJ5PSI0MCIvPjxwYXRoIGQ9Ik0yMDggOTBIMzR2MTI0aDE4OFY5MHptMiAxMTB2Mkg0NlYxMDJoMTY0ek01MCA2NHYtNmgxNTZ2MTJINTB6bTE2LTMydi02aDEyNHYxMkg2NnoiLz48L3N2Zz4=)
+ * @bold ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI1NiAyNTYiIGZpbGw9IiMwMDAiPjxyZWN0IHdpZHRoPSIyNTYiIGhlaWdodD0iMjU2IiBmaWxsPSIjRkZGIiByeD0iNDAiIHJ5PSI0MCIvPjxwYXRoIGQ9Ik0yMDggOTZIMjh2MTI0aDIwMFY5NnptLTQgMTAwSDUydi03NmgxNTJ6TTQ0IDY4VjU2aDE2OHYyNEg0NHptMTYtNDBWMTZoMTM2djI0SDYweiIvPjwvc3ZnPg==)
+ * @fill ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI1NiAyNTYiIGZpbGw9IiMwMDAiPjxyZWN0IHdpZHRoPSIyNTYiIGhlaWdodD0iMjU2IiBmaWxsPSIjRkZGIiByeD0iNDAiIHJ5PSI0MCIvPjxwYXRoIGQ9Ik0yMjQgMTA0djExMkgzMlY4OGgxOTJ6TTU2IDcyaDE1MlY1Nkg0OHYxNnptMTYtMzJoMTIwVjI0SDY0djE2eiIvPjwvc3ZnPg==)
+ * @duotone ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI1NiAyNTYiIGZpbGw9IiMwMDAiPjxyZWN0IHdpZHRoPSIyNTYiIGhlaWdodD0iMjU2IiBmaWxsPSIjRkZGIiByeD0iNDAiIHJ5PSI0MCIvPjxwYXRoIGQ9Ik0yMTYgMTA0djEwNEg0MFY5NmgxNzZ6IiBvcGFjaXR5PSIuMiIvPjxwYXRoIGQ9Ik0yMDggODhIMzJ2MTI4aDE5MlY4OHptMCAxMTJINDh2LTk2aDE2MHpNNDggNjR2LThoMTYwdjE2SDQ4em0xNi0zMnYtOGgxMjh2MTZINjR6Ii8+PC9zdmc+)
+ */
+const I: Icon = React.forwardRef((props, ref) => (
+  <SSRBase ref={ref} {...props} weights={weights} />
+));
+
+I.displayName = "CardsThreeIcon";
+
+/** @deprecated Use CardsThreeIcon */
+export const CardsThree = I;
+export { I as CardsThreeIcon }

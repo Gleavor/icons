@@ -1,0 +1,25 @@
+
+/* GENERATED FILE */
+import * as React from "react";
+import type { Icon } from "../lib/types";
+import SSRBase from "../lib/SSRBase";
+import weights from "../defs/Crop";
+
+
+/**
+ * @regular ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI1NiAyNTYiIGZpbGw9IiMwMDAiPjxyZWN0IHdpZHRoPSIyNTYiIGhlaWdodD0iMjU2IiBmaWxsPSIjRkZGIiByeD0iNDAiIHJ5PSI0MCIvPjxwYXRoIGQ9Ik0yNDAgMTkydjhoLTQwdjQwaC0xNnYtNDBINTZWNzJIMTZWNTZoNDBWMTZoMTZ2MTY4aDE2OHpNOTYgNzJoODh2OTZoMTZWNTZIODh2MTZ6Ii8+PC9zdmc+)
+ * @thin ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI1NiAyNTYiIGZpbGw9IiMwMDAiPjxyZWN0IHdpZHRoPSIyNTYiIGhlaWdodD0iMjU2IiBmaWxsPSIjRkZGIiByeD0iNDAiIHJ5PSI0MCIvPjxwYXRoIGQ9Ik0yMzYgMTkydjRoLTQwdjQwaC04di00MEg2MFY2OEgyMHYtOGg0MFYyMGg4djE2OGgxNjh6TTk2IDY4aDkydjk2aDhWNjBIOTJ2OHoiLz48L3N2Zz4=)
+ * @light ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI1NiAyNTYiIGZpbGw9IiMwMDAiPjxyZWN0IHdpZHRoPSIyNTYiIGhlaWdodD0iMjU2IiBmaWxsPSIjRkZGIiByeD0iNDAiIHJ5PSI0MCIvPjxwYXRoIGQ9Ik0yMzggMTkydjZoLTQwdjQwaC0xMnYtNDBINThWNzBIMThWNThoNDBWMThoMTJ2MTY4aDE2OHpNOTYgNzBoOTB2OTZoMTJWNThIOTB2MTJ6Ii8+PC9zdmc+)
+ * @bold ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI1NiAyNTYiIGZpbGw9IiMwMDAiPjxyZWN0IHdpZHRoPSIyNTYiIGhlaWdodD0iMjU2IiBmaWxsPSIjRkZGIiByeD0iNDAiIHJ5PSI0MCIvPjxwYXRoIGQ9Ik0yNDQgMTkydjEyaC00MHY0MGgtMjR2LTQwSDUyVjc2SDEyVjUyaDQwVjEyaDI0djE2OGgxNjh6TTEwNCA3Nmg3NnY4OGgyNFY1Mkg5MnYyNHoiLz48L3N2Zz4=)
+ * @fill ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI1NiAyNTYiIGZpbGw9IiMwMDAiPjxyZWN0IHdpZHRoPSIyNTYiIGhlaWdodD0iMjU2IiBmaWxsPSIjRkZGIiByeD0iNDAiIHJ5PSI0MCIvPjxwYXRoIGQ9Ik0yMDggMzJIMzJ2MTkyaDE5MlYzMnptLTg4IDQ4aDU2djY0aC0xNlY5NmgtNDhWODB6bTcyIDk2aC0xNnYyNGgtMTZ2LTI0SDgwVjk2SDU2VjgwaDI0VjU2aDE2djEwNGgxMDR2MTZ6Ii8+PC9zdmc+)
+ * @duotone ![img](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDI1NiAyNTYiIGZpbGw9IiMwMDAiPjxyZWN0IHdpZHRoPSIyNTYiIGhlaWdodD0iMjU2IiBmaWxsPSIjRkZGIiByeD0iNDAiIHJ5PSI0MCIvPjxwYXRoIGQ9Ik0xOTIgNjR2MTI4SDY0VjY0eiIgb3BhY2l0eT0iLjIiLz48cGF0aCBkPSJNMjQwIDE5MnY4aC00MHY0MGgtMTZ2LTQwSDU2VjcySDE2VjU2aDQwVjE2aDE2djE2OGgxNjh6TTk2IDcyaDg4djk2aDE2VjU2SDg4djE2eiIvPjwvc3ZnPg==)
+ */
+const I: Icon = React.forwardRef((props, ref) => (
+  <SSRBase ref={ref} {...props} weights={weights} />
+));
+
+I.displayName = "CropIcon";
+
+/** @deprecated Use CropIcon */
+export const Crop = I;
+export { I as CropIcon }

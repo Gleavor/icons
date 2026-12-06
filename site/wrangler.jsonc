@@ -1,0 +1,25 @@
+{
+  // Cloudflare Worker that serves the icons site at gleavor.com/icons/.
+  // Workers Builds: root directory "site", build command "npm run build",
+  // deploy command "npx wrangler deploy" on main and "npx wrangler preview" on
+  // every other branch. The Worker name in the dashboard must match "name" below.
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "gleavor-icons",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    // The site builds into dist/icons/, so its files keep their /icons/ paths.
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "none"
+  },
+  "routes": [
+    // Only /icons on the bare domain. The "gleavor" Worker (private Gleavor/site repository) has
+    // gleavor.com/*; Cloudflare picks the most specific route, so /icons always lands here.
+    { "pattern": "gleavor.com/icons*", "zone_name": "gleavor.com" }
+  ],
+  "workers_dev": true,
+  // Required by "npx wrangler preview", which builds of non-main branches run.
+  "previews": {}
+}

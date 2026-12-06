@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gleavor Icons</title>
+<meta name="description" content="1,512 sharp-cornered icons in six weights. Free and MIT licensed, with the same names and React API as Phosphor.">
+<link rel="canonical" href="https://gleavor.com/icons/">
+<link rel="alternate" hreflang="en" href="https://gleavor.com/icons/">
+<link rel="alternate" hreflang="pt-BR" href="https://gleavor.com/icons/pt-br/">
+<link rel="alternate" hreflang="x-default" href="https://gleavor.com/icons/">
+<script>
+  // Visitors whose browser asks for Portuguese first go to /icons/pt-br/, once. Choosing a language with the
+  // switch in the top bar is remembered and wins. Crawlers are left on the page they asked for (Google advises
+  // against redirecting them by language); both pages list each other with hreflang. Removed from the
+  // Portuguese page at build time.
+  (() => {
+    try {
+      const chosen = localStorage.getItem("gleavor-lang");
+      const first = ((navigator.languages && navigator.languages[0]) || navigator.language || "").toLowerCase();
+      if (!chosen && first.startsWith("pt") && !/bot|crawl|spider|slurp|lighthouse/i.test(navigator.userAgent)) {
+        location.replace("pt-br/" + location.search + location.hash);
+      }
+    } catch {}
+  })();
+</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%3E%3Cstyle%3Epath%7Bfill:%23141414%7D@media%20(prefers-color-scheme:dark)%7Bpath%7Bfill:%23fff%7D%7D%3C/style%3E%3Cpath%20fill-rule='evenodd'%20d='M15.9263%200L0%207.96313V23.9631L16%2031.9263L31.9263%2023.9631V8.03687L31.8525%207.96313L31.7788%208.03687H16L15.9263%207.96313V0ZM0.0737327%2015.9263L15.9263%207.96313L16%2015.9263L31.8525%2016L15.9263%2023.9631L0.147465%2016.0737L0.0737327%2015.9263Z'/%3E%3C/svg%3E">
+<style>
+/* VOICE  calm and plain, like a good docs site: find an icon, copy it, leave
+   IDEA   the look of the Gleavor studio page (gleavor.com, since 6 Dec 2026): the moving blue gradient with grain under a
+          navy scrim on top, white working page below
+   TOKENS every colour and text size is a Figma variable of "Gleavor / Colors" or a "Gleavor/..." text style in the
+          Gleavor Figma file, under the same names as the studio site's stylesheet. Unlike the studio site,
+          this page also uses the Dark values: it follows the system theme, and flips scheme when the chosen icon
+          colour lacks 3:1 contrast on the page. The one colour not in Figma is --done (a finished copy or download)
+   TYPE   Manrope Medium for headings, Geist for the rest, served from this site; the logo is the Figma lockup as
+          outlines (node 2016:281), so its font is never loaded
+   LAYOUT hero (top bar, name, two buttons), sticky toolbar, grid with details opening inline, install, support,
+          footer with the wordmark */
+:root{
+  color-scheme:light dark;
+  /* Gleavor / Colors, Light and Dark modes */
+  --surface-page:light-dark(#ffffff,#0d1118);
+  --surface-sunken:light-dark(rgb(20 20 20/.06),rgb(255 255 255/.06));
+  --overlay-on-surface:light-dark(rgb(0 0 0/.04),rgb(255 255 255/.08));
+  --overlay-on-surface-pressed:light-dark(rgb(0 0 0/.08),rgb(255 255 255/.16));
+  --overlay-on-primary:light-dark(rgb(255 255 255/.08),rgb(0 0 0/.08));
+  --overlay-on-primary-pressed:light-dark(rgb(255 255 255/.16),rgb(0 0 0/.16));
+  --action-primary:light-dark(#141414,#f2f4f8);
+  --action-accent:light-dark(#2b5ad1,#91bdff);
+  --text-primary:light-dark(#141414,#f2f4f8);
+  --text-secondary:light-dark(#5f5f5f,#a3acbb);
+  --text-on-primary:light-dark(#ffffff,#0d1118);
+  --border-default:light-dark(rgb(20 20 20/.10),rgb(255 255 255/.12));
+  --focus-ring:light-dark(#2b5ad1,#91bdff);
+  /* Gleavor / Colors, the same in every mode */
+  --overlay-scrim:rgb(26 49 112/.64);
+  --gradient-light:#91bdff;
+  --gradient-navy:#1a3170;
+  --gradient-blue:#2b5ad1;
+  --gradient:linear-gradient(120deg,var(--gradient-light) 0%,var(--gradient-navy) 52%,var(--gradient-blue) 100%);
+  /* Not in Figma: the green of a finished copy or download, 3:1 or more on both page colours */
+  --done:light-dark(#1f7a3d,#6fdc8c);
+
+  /* Gleavor text styles: Manrope Medium for headings, Geist for everything else */
+  --font-head:Manrope,Geist,system-ui,sans-serif;
+  --font-text:Geist,system-ui,sans-serif;
+  --display:500 56px/60px var(--font-head);           --display-ls:-.03em;
+  --heading-44:500 44px/48px var(--font-head);        --heading-44-ls:-.02em;
+  --heading-20:500 20px/24px var(--font-head);        --heading-20-ls:-.01em;
+  --copy-18:400 18px/28px var(--font-text);
+  --copy-16:400 16px/24px var(--font-text);
+  --button-16:500 16px/24px var(--font-text);
+  --label-14:400 14px/20px var(--font-text);
+  --label-14-medium:500 14px/20px var(--font-text);
+  --label-13:400 13px/16px var(--font-text);
+
+  /* Gleavor / Layout */
+  --radius-card:14px;
+  --radius-panel:20px;
+}
+/* Phones: the mobile sizes of the same styles ("Gleavor/.../mobile" in Figma) */
+@media(max-width:860px){:root{--display:500 38px/42px var(--font-head);--heading-44:500 32px/36px var(--font-head)}}
+@media(max-width:400px){:root{--display:500 34px/38px var(--font-head)}}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+/* When the chosen icon colour lacks 3:1 contrast on the page, the page flips scheme */
+:root[data-surface=light]{color-scheme:light}:root[data-surface=dark]{color-scheme:dark}
+/* Brand mode: the gradient band */
+.brand{
+  --surface-sunken:rgb(255 255 255/.10);
+  --overlay-on-surface:rgb(255 255 255/.08);
+  --overlay-on-surface-pressed:rgb(255 255 255/.16);
+  --overlay-on-primary:rgb(0 0 0/.08);
+  --overlay-on-primary-pressed:rgb(0 0 0/.16);
+  --action-primary:#f8f8f8;
+  --action-accent:#91bdff;
+  --text-primary:#f8f8f8;
+  --text-secondary:#c9d5f2;
+  --text-on-primary:#141414;
+  --border-default:#f8f8f8;
+  --focus-ring:#f8f8f8;
+  color:var(--text-primary);
+}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+html{scroll-padding-top:90px}
+body{margin:0;background:var(--surface-page);color:var(--text-primary);font:var(--copy-16);overflow-x:clip;transition:background-color .2s,color .2s}
+h1,h2,h3{font-weight:500;text-wrap:balance;margin:0}
+p{text-wrap:pretty}
+a{color:inherit}button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--focus-ring);outline-offset:3px}
+.gi{width:20px;height:20px;flex:none}
+.wrap{max-width:1240px;margin-inline:auto;padding-inline:max(4vw,16px)}
+/* Buttons: one shape, two kinds, as on the home page. Hover and pressed are overlay layers, as in the Figma kit */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;border:1px solid transparent;background:none;cursor:pointer;text-decoration:none;font:var(--button-16);white-space:nowrap;transition:background-color .15s,transform .15s}
+.btn:active{transform:translateY(1px)}
+.btn.primary{background-color:var(--action-primary);color:var(--text-on-primary)}
+.btn.primary:hover{background-image:linear-gradient(var(--overlay-on-primary),var(--overlay-on-primary))}
+.btn.primary:active{background-image:linear-gradient(var(--overlay-on-primary-pressed),var(--overlay-on-primary-pressed))}
+.btn.outline{border-color:var(--border-default);color:var(--text-primary)}
+.btn.outline:hover{background-color:var(--overlay-on-surface)}
+.btn.outline:active{background-color:var(--overlay-on-surface-pressed)}
+code,pre{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13.5px}
+pre{margin:0;white-space:pre-wrap}code{overflow-wrap:anywhere}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+/* Grain: tiled SVG noise over the gradient, the same tile and blend as the home page */
+.grain{position:absolute;inset:0;pointer-events:none;z-index:1;opacity:.4;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 1.6 -.3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");background-size:240px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+/* Hero: centred text. The shader and its grain sit under a navy scrim
+   that is solid in the middle, where the text and the links are, and fades out towards the edges, so white text keeps
+   4.5:1 even when the lightest blue of the moving gradient passes under it, and the colour still shows at the sides */
+.hero{position:relative;overflow:hidden;background:var(--gradient)}
+.hero .bg{position:absolute;inset:0}.hero .bg canvas{width:100%;height:100%;display:block}
+.hero::before{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;background:radial-gradient(ellipse 65% 95% at 50% 50%,var(--overlay-scrim) 0%,var(--overlay-scrim) 60%,transparent 100%)}
+.hero .in{position:relative;z-index:4}
+/* Under the scrim the grain is stronger, so it shows about as much as on a bare gradient */
+.hero > .grain{opacity:.75}
+/* Once the shader draws, its canvas carries the same grain (src/hero-shader.js), so the CSS layer goes */
+.live > .grain{display:none}
+.top{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:16px;padding-block:20px}
+.top .btn{justify-self:end;min-height:42px;padding:0 16px}
+/* The logo is the Figma lockup: mark 128 and name, 472 by 128 */
+.brand-mark{display:flex;align-items:center;text-decoration:none}
+.brand-mark .logo{width:103px;height:28px;flex:none}
+.links{display:flex;gap:2px}
+.links a{padding:6px 12px;border-radius:999px;font:var(--label-14);text-decoration:none;white-space:nowrap}
+.links a:hover{background:var(--overlay-on-surface)}
+/* On the gradient the outline buttons are glass: no fill and a blur, navy on hover. The top bar's button sits past
+   the scrim, where the lightest blue passes, so it keeps the navy tint under its blur */
+.hero .btn.outline{background-color:transparent;-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px)}
+.hero .btn.outline:hover{background-color:var(--overlay-scrim)}
+.top .btn.outline{background-color:var(--overlay-scrim)}
+.top .btn.outline:hover{background-image:linear-gradient(var(--overlay-on-surface),var(--overlay-on-surface))}
+.hero-text{display:grid;gap:24px;justify-items:center;text-align:center;padding-block:56px 76px}
+.hero h1{font:var(--display);letter-spacing:var(--display-ls)}
+.lead{font:var(--copy-18);max-width:46ch;margin:0}
+.hero .row{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+@media(max-width:960px){.links{display:none}.top{grid-template-columns:1fr auto}}
+@media(max-width:860px){.hero::before{background:var(--overlay-scrim)}.hero-text{padding-block:28px 56px}}
+</style>
+<header class="hero brand">
+  <div class="bg" id="shader" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="in wrap">
+    <div class="top">
+      <a class="brand-mark" href="./" aria-label="Gleavor Icons home">
+        <svg class="logo" viewBox="0 0 472 128" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M63.7051 0L0 31.8525V95.8525L64 127.705L127.705 95.8525V32.1475L127.41 31.8525L127.115 32.1475H64L63.7051 31.8525V0ZM0.294931 63.7051L63.7051 31.8525L64 63.7051L127.41 64L63.7051 95.8525L0.589862 64.2949L0.294931 63.7051Z"/><path fill="currentColor" d="M205.941 52.268C204.213 44.108 197.877 39.212 187.701 39.212C173.013 39.212 166.965 52.268 166.965 65.132C166.965 78.092 171.669 91.148 187.317 91.148C198.165 91.148 206.805 83.66 206.901 72.716H187.509V63.5H218.517V99.5H210.645L208.149 90.092H207.957C203.349 97.004 196.917 100.94 186.549 100.94C166.677 100.94 155.541 85.868 155.541 65.132C155.541 44.492 168.021 29.42 187.797 29.42C205.653 29.42 215.253 39.116 217.365 52.268H205.941ZM227.463 30.86H237.639V99.5H227.463V30.86ZM268.068 92.684C276.42 92.684 279.78 87.5 280.644 84.524H290.724C288.228 93.836 280.932 100.94 268.356 100.94C253.092 100.94 243.78 90.38 243.78 75.02C243.78 59.084 253.092 49.1 267.876 49.1C283.716 49.1 291.492 60.14 291.492 77.612H253.86C253.86 85.868 259.14 92.684 268.068 92.684ZM267.876 57.068C259.716 57.068 253.86 62.54 253.86 70.124H281.412C281.412 62.54 276.036 57.068 267.876 57.068ZM327.011 63.308C327.011 59.756 324.899 57.068 318.179 57.068C310.115 57.068 307.139 59.564 306.659 65.9H296.867C297.347 56.492 303.395 49.1 318.179 49.1C329.027 49.1 337.091 53.228 337.091 66.284V89.612C337.091 93.068 337.859 94.892 341.795 94.508V99.308C339.491 100.172 337.859 100.364 335.939 100.364C330.563 100.364 328.067 98.444 327.107 93.644H326.915C323.843 97.964 318.275 100.94 310.691 100.94C300.707 100.94 294.563 95.18 294.563 86.924C294.563 76.172 302.531 72.812 314.819 70.412C322.403 68.972 327.011 68.012 327.011 63.308ZM312.899 92.972C321.251 92.972 327.011 88.844 327.011 80.876V73.484C325.379 74.636 321.443 75.788 316.739 76.748C308.387 78.572 304.739 80.972 304.739 85.964C304.739 90.476 307.427 92.972 312.899 92.972ZM340.897 50.444H351.553L363.937 88.844H364.033L376.417 50.444H387.073L369.697 99.5H358.273L340.897 50.444ZM411.721 100.94C396.361 100.94 387.049 90.284 387.049 75.02C387.049 59.756 396.361 49.1 411.721 49.1C427.081 49.1 436.393 59.756 436.393 75.02C436.393 90.284 427.081 100.94 411.721 100.94ZM411.721 92.684C421.321 92.684 426.313 85.1 426.313 75.02C426.313 64.844 421.321 57.356 411.721 57.356C402.121 57.356 397.129 64.844 397.129 75.02C397.129 85.1 402.121 92.684 411.721 92.684ZM465.632 49.292C467.36 49.292 468.608 49.388 470.048 49.58V59.084H469.856C460.16 57.452 452.384 63.98 452.384 74.444V99.5H442.304V50.444H452.384V59.66H452.576C455.168 53.516 459.2 49.292 465.632 49.292Z"/></svg>
+      </a>
+      <nav class="links" aria-label="Main"><a href="#icons">Icons</a><a href="#install">Install</a><a href="#support">Support</a></nav>
+      <a class="btn outline" href="pt-br/" hreflang="pt-BR" lang="pt-BR" data-lang="pt-br"><i data-gi="globe-simple"></i>Português</a>
+    </div>
+    <div class="hero-text">
+      <h1>Gleavor Icons</h1>
+      <p class="lead">1,512 sharp-cornered icons in six weights. Free and MIT licensed, with the same names and React API as Phosphor.</p>
+      <div class="row">
+        <a class="btn primary" href="#icons"><i data-gi="arrow-down"></i>Browse icons</a>
+        <a class="btn outline" href="#install">Get started<i data-gi="arrow-right"></i></a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<style>
+.bar{position:sticky;top:0;z-index:10;background:var(--surface-page);border-bottom:1px solid var(--border-default);transition:background-color .2s}
+.bar .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding-top:12px;padding-bottom:12px}
+.tool{display:flex;align-items:center;gap:10px;background:var(--surface-sunken);border-radius:999px;padding:0 14px;min-height:44px;font:var(--label-14);position:relative}
+.tool > .gi{color:var(--text-secondary)}
+.weight select{appearance:none;border:0;background:none;font:var(--label-14-medium);padding:0 22px 0 0;min-height:44px;cursor:pointer;outline:none}
+.weight select option{color:#141414;background:#fff}
+.weight .caret{position:absolute;right:12px;pointer-events:none;display:flex;color:var(--text-secondary)}.weight .caret .gi{width:16px;height:16px}
+.weight:focus-within,.search:focus-within{outline:2px solid var(--focus-ring);outline-offset:1px}
+.search{flex:1 1 240px}
+.search input{flex:1;border:0;background:none;font:var(--copy-16);min-height:44px;outline:none}
+.search input::placeholder{color:var(--text-secondary)}
+.search input::-webkit-search-cancel-button{display:none}
+.icon-btn{display:grid;place-items:center;width:44px;height:44px;border-radius:999px;border:0;background:var(--surface-sunken);cursor:pointer;color:var(--text-primary);flex:none}
+.icon-btn:hover{background-image:linear-gradient(var(--overlay-on-surface),var(--overlay-on-surface))}
+.icon-btn .gi{width:22px;height:22px}
+.icon-btn.done{color:var(--done)}
+.search .icon-btn{width:32px;height:32px;background:none;margin-right:-8px}
+.size output{min-width:40px;font:var(--label-14-medium);font-variant-numeric:tabular-nums}
+.size input{width:110px;accent-color:var(--action-accent)}
+.color{padding:0;overflow:hidden;cursor:pointer;min-width:112px;justify-content:center;font:var(--label-14-medium);font-variant-numeric:tabular-nums;box-shadow:inset 0 0 0 1px var(--border-default)}
+.color input{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%;height:100%;border:0;padding:0}
+.color:focus-within{outline:2px solid var(--focus-ring);outline-offset:2px}
+.count{color:var(--text-secondary);font:var(--label-13);margin-left:auto;padding:0 4px}
+@media(max-width:700px){.bar{position:static}.size,.count{display:none}}
+</style>
+<section id="icons" aria-labelledby="iconsTitle">
+  <h2 id="iconsTitle" class="sr">Icons</h2>
+  <div class="bar">
+    <div class="wrap" role="toolbar" aria-label="Icon settings">
+      <label class="tool weight" title="Weight"><i data-gi="pencil-simple-line"></i><span class="sr">Weight</span>
+        <select id="weight">
+          <option value="thin">Thin</option><option value="light">Light</option><option value="regular" selected>Regular</option><option value="bold">Bold</option><option value="fill">Fill</option><option value="duotone">Duotone</option>
+        </select>
+        <span class="caret"><i data-gi="caret-down"></i></span>
+      </label>
+      <label class="tool search"><i data-gi="magnifying-glass"></i><span class="sr">Search icons</span>
+        <input id="q" type="search" placeholder="Search 1,512 icons" autocomplete="off">
+        <button class="icon-btn" id="clear" type="button" aria-label="Clear search" hidden><i data-gi="x"></i></button>
+      </label>
+      <label class="tool size" title="Size"><output id="sizeOut" for="size">32px</output><input id="size" type="range" min="16" max="96" step="4" value="32" aria-label="Icon size"></label>
+      <label class="tool color" id="colorTool" title="Icon color"><input id="color" type="color" value="#141414" aria-label="Icon color"><span id="hex">#141414</span></label>
+      <button class="icon-btn" id="reset" type="button" title="Restore default settings" aria-label="Restore default settings"><i data-gi="arrow-counter-clockwise"></i></button>
+      <button class="icon-btn" id="link" type="button" title="Copy link to these settings" aria-label="Copy link to these settings"><i data-gi="link"></i></button>
+      <button class="icon-btn" id="random" type="button" title="Randomize" aria-label="Randomize settings"><i data-gi="dice-five"></i></button>
+      <span class="count" id="count" aria-live="polite">Loading</span>
+    </div>
+  </div>
+
+  <style>
+  .browse{padding-top:24px;padding-bottom:64px}
+  #grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:4px}
+  .cell{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;min-height:116px;padding:12px 6px;border:0;border-radius:var(--radius-card);background:none;cursor:pointer;color:var(--text-primary)}
+  .cell:hover{background:var(--surface-sunken)}
+  .cell[aria-expanded=true]{background:var(--surface-sunken);outline:1.5px solid var(--action-accent)}
+  .cell svg{width:var(--s,32px);height:var(--s,32px);fill:var(--c,currentColor);flex:none}
+  .cell em{font-style:normal;font:var(--label-13);color:var(--text-secondary);max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .empty{padding:48px 0;color:var(--text-secondary);text-align:center}
+  .more{display:flex;justify-content:center;margin-top:20px}
+  </style>
+  <div class="wrap browse">
+    <div id="grid"></div>
+    <p class="empty" id="empty" hidden></p>
+    <div class="more"><button class="btn outline" id="more" type="button" hidden>Show all icons</button></div>
+  </div>
+</section>
+
+<style>
+.detail{grid-column:1/-1;position:relative;display:grid;grid-template-columns:300px minmax(0,1fr);gap:28px;padding:22px;margin:8px 0 12px;border:1px solid var(--border-default);border-radius:var(--radius-panel);background:var(--surface-page)}
+.close{position:absolute;right:-12px;top:-12px;width:36px;height:36px;border-radius:50%;border:0;background:var(--action-primary);color:var(--text-on-primary);cursor:pointer;display:grid;place-items:center}
+.close .gi{width:22px;height:22px}
+.head{display:flex;gap:16px;align-items:center}
+.stage{width:96px;height:96px;flex:none;border-radius:var(--radius-card);background:var(--surface-sunken);display:grid;place-items:center;position:relative}
+.stage svg{position:absolute;width:64px;height:64px}
+.stage .sharp{fill:var(--c,var(--text-primary))}.stage .orig{fill:var(--gradient-blue)}
+.stage[data-view=overlay] .orig{opacity:.55}
+.stage[data-view=gleavor] .orig,.stage[data-view=phosphor] .sharp{display:none}
+.stage[data-view=phosphor] .orig{fill:var(--c,var(--text-primary));opacity:1}
+.head h3{font:var(--heading-20);letter-spacing:var(--heading-20-ls);overflow-wrap:anywhere}
+.head p{margin:4px 0 0;color:var(--text-secondary);font:var(--label-13)}
+.views{display:flex;gap:2px;background:var(--surface-sunken);border-radius:999px;padding:3px;margin:12px 0 0;width:max-content;max-width:100%}
+.views button{border:0;background:none;border-radius:999px;padding:0 10px;min-height:28px;cursor:pointer;font:var(--label-13);font-weight:500;color:var(--text-secondary)}
+.views button[aria-pressed=true]{background:var(--surface-page);color:var(--text-primary);box-shadow:0 1px 3px rgba(0,0,0,.12)}
+.acts{display:grid;grid-template-columns:1fr 1fr auto;gap:6px;padding-top:14px;margin-top:14px;border-top:1px solid var(--border-default);align-items:start}
+.act{display:flex;align-items:center;gap:8px;min-height:40px;padding:0 10px;border:0;border-radius:var(--radius-card);background:none;cursor:pointer;font:var(--label-14-medium);text-align:left;color:var(--text-primary)}
+.act:hover{background:var(--surface-sunken)}
+.act .gi{width:20px;height:20px}
+.act.done .gi{color:var(--done)}
+.morebtn{grid-row:1/3;grid-column:3;width:40px;padding:0;justify-content:center;height:86px}
+.tabs{display:flex;flex-wrap:wrap;gap:2px;border-bottom:1px solid var(--border-default)}
+.tabs button{border:0;background:none;padding:10px 14px;min-height:44px;cursor:pointer;font:var(--label-14-medium);color:var(--text-secondary);border-bottom:2px solid transparent;margin-bottom:-1px}
+.tabs button[aria-selected=true]{color:var(--text-primary);border-bottom-color:var(--text-primary)}
+.pane{position:relative;background:var(--surface-sunken);border-radius:var(--radius-card);margin-top:14px;padding:16px 56px 16px 18px;min-height:120px}
+.pane .copy{position:absolute;right:6px;top:6px;background:none}
+.tagcloud{display:flex;flex-wrap:wrap;gap:6px}
+.tagcloud button{border:1px solid var(--border-default);background:var(--surface-page);border-radius:999px;padding:4px 12px;min-height:32px;cursor:pointer;font:var(--label-13);color:var(--text-primary)}
+.tagcloud button:hover{border-color:var(--text-primary)}
+.ad{margin-top:14px}
+.ad .ph{border:1px dashed var(--border-default);border-radius:var(--radius-card);color:var(--text-secondary);font:var(--label-13);min-height:100px;display:grid;place-items:center;text-align:center;padding:12px}
+@media(max-width:860px){.detail{grid-template-columns:minmax(0,1fr)}.close{right:8px;top:8px}}
+</style>
+<template id="detailTpl">
+  <div class="detail" role="region" aria-label="Icon details">
+    <button class="close" type="button" aria-label="Close details" title="Close (Esc)"><i data-gi="x"></i></button>
+    <div>
+      <div class="head">
+        <div class="stage" data-view="gleavor"></div>
+        <div>
+          <h3 class="dName"></h3>
+          <p class="dFile"></p>
+        </div>
+      </div>
+      <div class="views" role="group" aria-label="Compare with Phosphor">
+        <button type="button" data-view="gleavor" aria-pressed="true">Gleavor</button>
+        <button type="button" data-view="overlay" aria-pressed="false">Overlay</button>
+        <button type="button" data-view="phosphor" aria-pressed="false">Phosphor</button>
+      </div>
+      <div class="acts">
+        <button class="act dl" type="button" data-act="dl-svg" title="Download SVG"><i data-gi="arrow-fat-lines-down:fill"></i>SVG</button>
+        <button class="act dl" type="button" data-act="dl-raw" title="Download raw SVG with editable strokes"><i data-gi="arrow-fat-lines-down:fill"></i>SVG Raw</button>
+        <button class="act morebtn" type="button" data-act="more" aria-expanded="false" title="More actions" aria-label="More actions"><i data-gi="caret-double-right"></i></button>
+        <button class="act" type="button" data-act="copy-svg" title="Copy SVG"><i data-gi="copy:fill"></i>SVG</button>
+        <button class="act" type="button" data-act="copy-raw" title="Copy raw SVG with editable strokes"><i data-gi="copy:fill"></i>SVG Raw</button>
+        <button class="act dl extra" type="button" data-act="dl-png" hidden><i data-gi="arrow-fat-lines-down:fill"></i>PNG</button>
+        <button class="act extra" type="button" data-act="copy-data" hidden><i data-gi="copy:fill"></i>Data SVG</button>
+      </div>
+    </div>
+    <div>
+      <div class="tabs" role="tablist" aria-label="Usage">
+        <button type="button" role="tab" data-tab="tags" aria-selected="true">Tags</button>
+        <button type="button" role="tab" data-tab="react" aria-selected="false">React</button>
+        <button type="button" role="tab" data-tab="web" aria-selected="false">Web</button>
+      </div>
+      <div class="pane" role="tabpanel">
+        <div class="tagcloud" data-pane="tags"></div>
+        <pre data-pane="react" hidden><code></code></pre>
+        <pre data-pane="web" hidden><code></code></pre>
+        <button class="icon-btn copy" type="button" data-act="copy-snippet" title="Copy snippet" aria-label="Copy snippet" hidden><i data-gi="copy:fill"></i></button>
+      </div>
+      <div class="ad" hidden></div>
+    </div>
+  </div>
+</template>
+
+<style>
+.plain{padding:96px 0;border-top:1px solid var(--border-default)}
+.plain h2{font:var(--heading-44);letter-spacing:var(--heading-44-ls);margin-bottom:16px}
+.plain p{max-width:56ch;margin:0 0 24px;font:var(--copy-18);color:var(--text-secondary)}
+.codes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:12px}
+.snip{position:relative;background:var(--surface-sunken);border-radius:var(--radius-card);padding:14px 56px 14px 16px}
+.snip span{display:block;margin-bottom:8px;font:var(--label-13);color:var(--text-secondary)}
+.snip .icon-btn{position:absolute;right:6px;top:6px;background:none}
+.support .row{display:flex;flex-wrap:wrap;gap:10px}
+@media(max-width:860px){.plain{padding:72px 0}}
+/* Footer, as on the home page: the logo with the Phosphor credit, the links, the legal line and the big wordmark */
+footer{border-top:1px solid var(--border-default);overflow:hidden}
+.foot{display:grid;grid-template-columns:2fr 1fr 1fr;gap:32px;padding-top:56px;padding-bottom:32px}
+.foot strong{display:flex}
+.foot strong .logo{width:88.5px;height:24px;flex:none}
+.foot-brand p{color:var(--text-secondary);max-width:62ch;margin:12px 0 0}
+.foot-brand a{text-underline-offset:3px}
+.foot h2{font:var(--label-14-medium);color:var(--text-secondary);margin-bottom:10px}
+.foot nav{display:grid;gap:6px;align-content:start}
+.foot nav a{text-decoration:none}.foot nav a:hover{text-decoration:underline;text-underline-offset:3px}
+.legal{padding-bottom:12px;font:var(--label-14);color:var(--text-secondary)}
+.legal span{display:block;border-top:1px solid var(--border-default);padding-top:20px}
+.word{display:flex;justify-content:center;color:var(--surface-sunken);overflow:hidden;padding:8px 0 4px;user-select:none}
+.word .logo{width:clamp(262px,79vw,1180px);height:auto}
+@media(max-width:760px){.foot{grid-template-columns:1fr}}
+</style>
+<section class="plain" id="install" aria-labelledby="installTitle">
+  <div class="wrap">
+    <h2 id="installTitle">Install</h2>
+    <p id="installNote">Same component names and props as <code>@phosphor-icons/react</code>. Every icon also ships as a plain SVG in <code>@gleavor/icons</code>.</p>
+    <div class="codes" id="codes"></div>
+  </div>
+</section>
+
+<section class="plain support" id="support" aria-labelledby="supportTitle">
+  <div class="wrap">
+    <h2 id="supportTitle">Support Gleavor Icons</h2>
+    <p>The icons are free and open source under the MIT license. If they save you time, a coffee helps pay for new icons and fixes.</p>
+    <div class="row">
+      <a class="btn primary" href="https://buymeacoffee.com/gleavor"><i data-gi="coffee"></i>Buy me a coffee</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot">
+    <div class="foot-brand">
+      <strong><svg class="logo" viewBox="0 0 472 128" role="img" aria-label="Gleavor" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M63.7051 0L0 31.8525V95.8525L64 127.705L127.705 95.8525V32.1475L127.41 31.8525L127.115 32.1475H64L63.7051 31.8525V0ZM0.294931 63.7051L63.7051 31.8525L64 63.7051L127.41 64L63.7051 95.8525L0.589862 64.2949L0.294931 63.7051Z"/><path fill="currentColor" d="M205.941 52.268C204.213 44.108 197.877 39.212 187.701 39.212C173.013 39.212 166.965 52.268 166.965 65.132C166.965 78.092 171.669 91.148 187.317 91.148C198.165 91.148 206.805 83.66 206.901 72.716H187.509V63.5H218.517V99.5H210.645L208.149 90.092H207.957C203.349 97.004 196.917 100.94 186.549 100.94C166.677 100.94 155.541 85.868 155.541 65.132C155.541 44.492 168.021 29.42 187.797 29.42C205.653 29.42 215.253 39.116 217.365 52.268H205.941ZM227.463 30.86H237.639V99.5H227.463V30.86ZM268.068 92.684C276.42 92.684 279.78 87.5 280.644 84.524H290.724C288.228 93.836 280.932 100.94 268.356 100.94C253.092 100.94 243.78 90.38 243.78 75.02C243.78 59.084 253.092 49.1 267.876 49.1C283.716 49.1 291.492 60.14 291.492 77.612H253.86C253.86 85.868 259.14 92.684 268.068 92.684ZM267.876 57.068C259.716 57.068 253.86 62.54 253.86 70.124H281.412C281.412 62.54 276.036 57.068 267.876 57.068ZM327.011 63.308C327.011 59.756 324.899 57.068 318.179 57.068C310.115 57.068 307.139 59.564 306.659 65.9H296.867C297.347 56.492 303.395 49.1 318.179 49.1C329.027 49.1 337.091 53.228 337.091 66.284V89.612C337.091 93.068 337.859 94.892 341.795 94.508V99.308C339.491 100.172 337.859 100.364 335.939 100.364C330.563 100.364 328.067 98.444 327.107 93.644H326.915C323.843 97.964 318.275 100.94 310.691 100.94C300.707 100.94 294.563 95.18 294.563 86.924C294.563 76.172 302.531 72.812 314.819 70.412C322.403 68.972 327.011 68.012 327.011 63.308ZM312.899 92.972C321.251 92.972 327.011 88.844 327.011 80.876V73.484C325.379 74.636 321.443 75.788 316.739 76.748C308.387 78.572 304.739 80.972 304.739 85.964C304.739 90.476 307.427 92.972 312.899 92.972ZM340.897 50.444H351.553L363.937 88.844H364.033L376.417 50.444H387.073L369.697 99.5H358.273L340.897 50.444ZM411.721 100.94C396.361 100.94 387.049 90.284 387.049 75.02C387.049 59.756 396.361 49.1 411.721 49.1C427.081 49.1 436.393 59.756 436.393 75.02C436.393 90.284 427.081 100.94 411.721 100.94ZM411.721 92.684C421.321 92.684 426.313 85.1 426.313 75.02C426.313 64.844 421.321 57.356 411.721 57.356C402.121 57.356 397.129 64.844 397.129 75.02C397.129 85.1 402.121 92.684 411.721 92.684ZM465.632 49.292C467.36 49.292 468.608 49.388 470.048 49.58V59.084H469.856C460.16 57.452 452.384 63.98 452.384 74.444V99.5H442.304V50.444H452.384V59.66H452.576C455.168 53.516 459.2 49.292 465.632 49.292Z"/></svg></strong>
+      <p>Icon designs by Helena Zhang and Tobias Fried for <a href="https://phosphoricons.com">Phosphor Icons</a>, used under the MIT license. Gleavor Icons converts them to sharp corners and is not affiliated with or endorsed by Phosphor. You can <a href="https://github.com/sponsors/phosphor-icons">support Phosphor</a> too.</p>
+    </div>
+    <nav aria-label="Pages">
+      <h2>Navigate</h2>
+      <a href="#icons">Icons</a><a href="#install">Install</a><a href="#support">Support</a><a href="https://github.com/Gleavor/icons">GitHub</a>
+    </nav>
+  </div>
+  <div class="wrap legal"><span>&copy; 2026 Gleavor. Gleavor Icons is MIT licensed.</span></div>
+  <div class="word" aria-hidden="true"><svg class="logo" viewBox="155 29 316 72.5" focusable="false"><path fill="currentColor" d="M205.941 52.268C204.213 44.108 197.877 39.212 187.701 39.212C173.013 39.212 166.965 52.268 166.965 65.132C166.965 78.092 171.669 91.148 187.317 91.148C198.165 91.148 206.805 83.66 206.901 72.716H187.509V63.5H218.517V99.5H210.645L208.149 90.092H207.957C203.349 97.004 196.917 100.94 186.549 100.94C166.677 100.94 155.541 85.868 155.541 65.132C155.541 44.492 168.021 29.42 187.797 29.42C205.653 29.42 215.253 39.116 217.365 52.268H205.941ZM227.463 30.86H237.639V99.5H227.463V30.86ZM268.068 92.684C276.42 92.684 279.78 87.5 280.644 84.524H290.724C288.228 93.836 280.932 100.94 268.356 100.94C253.092 100.94 243.78 90.38 243.78 75.02C243.78 59.084 253.092 49.1 267.876 49.1C283.716 49.1 291.492 60.14 291.492 77.612H253.86C253.86 85.868 259.14 92.684 268.068 92.684ZM267.876 57.068C259.716 57.068 253.86 62.54 253.86 70.124H281.412C281.412 62.54 276.036 57.068 267.876 57.068ZM327.011 63.308C327.011 59.756 324.899 57.068 318.179 57.068C310.115 57.068 307.139 59.564 306.659 65.9H296.867C297.347 56.492 303.395 49.1 318.179 49.1C329.027 49.1 337.091 53.228 337.091 66.284V89.612C337.091 93.068 337.859 94.892 341.795 94.508V99.308C339.491 100.172 337.859 100.364 335.939 100.364C330.563 100.364 328.067 98.444 327.107 93.644H326.915C323.843 97.964 318.275 100.94 310.691 100.94C300.707 100.94 294.563 95.18 294.563 86.924C294.563 76.172 302.531 72.812 314.819 70.412C322.403 68.972 327.011 68.012 327.011 63.308ZM312.899 92.972C321.251 92.972 327.011 88.844 327.011 80.876V73.484C325.379 74.636 321.443 75.788 316.739 76.748C308.387 78.572 304.739 80.972 304.739 85.964C304.739 90.476 307.427 92.972 312.899 92.972ZM340.897 50.444H351.553L363.937 88.844H364.033L376.417 50.444H387.073L369.697 99.5H358.273L340.897 50.444ZM411.721 100.94C396.361 100.94 387.049 90.284 387.049 75.02C387.049 59.756 396.361 49.1 411.721 49.1C427.081 49.1 436.393 59.756 436.393 75.02C436.393 90.284 427.081 100.94 411.721 100.94ZM411.721 92.684C421.321 92.684 426.313 85.1 426.313 75.02C426.313 64.844 421.321 57.356 411.721 57.356C402.121 57.356 397.129 64.844 397.129 75.02C397.129 85.1 402.121 92.684 411.721 92.684ZM465.632 49.292C467.36 49.292 468.608 49.388 470.048 49.58V59.084H469.856C460.16 57.452 452.384 63.98 452.384 74.444V99.5H442.304V50.444H452.384V59.66H452.576C455.168 53.516 459.2 49.292 465.632 49.292Z"/></svg></div>
+</footer>
+
+<script>
+  // The language switch remembers the choice, so the redirect above never overrides it.
+  for (const a of document.querySelectorAll("[data-lang]")) a.addEventListener("click", () => { try { localStorage.setItem("gleavor-lang", a.dataset.lang); } catch {} });
+</script>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>

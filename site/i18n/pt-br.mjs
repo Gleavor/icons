@@ -1,0 +1,76 @@
+// The Brazilian Portuguese page (/icons/pt-br/), made at build time from the built English index.html
+// (vite.config.js, plugin "pt-br-page"). Each pair is [English as it appears in the built page, Portuguese].
+// The build fails if an English string is missing, so an edit to index.html that changes one of these
+// strings has to update this list too. Icon names, tags and weight names stay in English (they are the API).
+// The icons are open source (MIT) since 6 Dec 2026, when the repository went public.
+export const PAIRS = [
+  ['<html lang="en">', '<html lang="pt-BR" data-root="../">'],
+  ["<title>Gleavor Icons</title>", "<title>Gleavor Icons: ícones gratuitos de cantos vivos</title>"],
+  [
+    '<meta name="description" content="1,512 sharp-cornered icons in six weights. Free and MIT licensed, with the same names and React API as Phosphor.">',
+    '<meta name="description" content="1.512 ícones de cantos vivos em seis pesos. Gratuitos e com licença MIT, com os mesmos nomes e a mesma API para React do Phosphor.">',
+  ],
+  ['<link rel="canonical" href="https://gleavor.com/icons/">', '<link rel="canonical" href="https://gleavor.com/icons/pt-br/">'],
+  [
+    '<a class="btn outline" href="pt-br/" hreflang="pt-BR" lang="pt-BR" data-lang="pt-br">',
+    '<a class="btn outline" href="../" hreflang="en" lang="en" data-lang="en">',
+  ],
+  ["</svg>Português</a>", "</svg>English</a>"],
+  ['aria-label="Gleavor Icons home"', 'aria-label="Início do Gleavor Icons"'],
+  ['aria-label="Main"', 'aria-label="Principal"'],
+  [
+    '<a href="#icons">Icons</a><a href="#install">Install</a><a href="#support">Support</a>',
+    '<a href="#icons">Ícones</a><a href="#install">Instalar</a><a href="#support">Apoiar</a>',
+  ],
+  [
+    '<p class="lead">1,512 sharp-cornered icons in six weights. Free and MIT licensed, with the same names and React API as Phosphor.</p>',
+    '<p class="lead">1.512 ícones de cantos vivos em seis pesos. Gratuitos e com licença MIT, com os mesmos nomes e a mesma API para React do Phosphor.</p>',
+  ],
+  ["</svg>Browse icons</a>", "</svg>Ver os ícones</a>"],
+  [">Get started<", ">Começar<"],
+  ['class="sr">Icons</h2>', 'class="sr">Ícones</h2>'],
+  ['aria-label="Icon settings"', 'aria-label="Configurações dos ícones"'],
+  ['title="Weight"', 'title="Peso"'],
+  ['<span class="sr">Weight</span>', '<span class="sr">Peso</span>'],
+  ['<span class="sr">Search icons</span>', '<span class="sr">Buscar ícones</span>'],
+  ['placeholder="Search 1,512 icons"', 'placeholder="Buscar entre 1.512 ícones, em inglês"'],
+  ['aria-label="Clear search"', 'aria-label="Limpar a busca"'],
+  ['title="Size"', 'title="Tamanho"'],
+  ['aria-label="Icon size"', 'aria-label="Tamanho do ícone"'],
+  ['title="Icon color"', 'title="Cor do ícone"'],
+  ['aria-label="Icon color"', 'aria-label="Cor do ícone"'],
+  ['title="Restore default settings" aria-label="Restore default settings"', 'title="Restaurar o padrão" aria-label="Restaurar as configurações padrão"'],
+  ['title="Copy link to these settings" aria-label="Copy link to these settings"', 'title="Copiar o link destas configurações" aria-label="Copiar o link destas configurações"'],
+  ['title="Randomize" aria-label="Randomize settings"', 'title="Sortear" aria-label="Sortear as configurações"'],
+  ['aria-live="polite">Loading</span>', 'aria-live="polite">Carregando</span>'],
+  ['hidden>Show all icons</button>', 'hidden>Mostrar todos os ícones</button>'],
+  ['aria-label="Icon details"', 'aria-label="Detalhes do ícone"'],
+  ['aria-label="Close details" title="Close (Esc)"', 'aria-label="Fechar os detalhes" title="Fechar (Esc)"'],
+  ['aria-label="Compare with Phosphor"', 'aria-label="Comparar com o Phosphor"'],
+  ['aria-pressed="false">Overlay</button>', 'aria-pressed="false">Sobrepor</button>'],
+  ['title="Download SVG"', 'title="Baixar SVG"'],
+  ['title="Download raw SVG with editable strokes"', 'title="Baixar o SVG raw, com traços editáveis"'],
+  ['title="More actions" aria-label="More actions"', 'title="Mais ações" aria-label="Mais ações"'],
+  ['title="Copy SVG"', 'title="Copiar SVG"'],
+  ['title="Copy raw SVG with editable strokes"', 'title="Copiar o SVG raw, com traços editáveis"'],
+  ['aria-label="Usage"', 'aria-label="Uso"'],
+  ['title="Copy snippet" aria-label="Copy snippet"', 'title="Copiar o código" aria-label="Copiar o código"'],
+  ['id="installTitle">Install</h2>', 'id="installTitle">Instalar</h2>'],
+  [
+    "Same component names and props as <code>@phosphor-icons/react</code>. Every icon also ships as a plain SVG in <code>@gleavor/icons</code>.",
+    "Os mesmos nomes de componente e as mesmas props do <code>@phosphor-icons/react</code>. Cada ícone também vem como SVG simples no <code>@gleavor/icons</code>.",
+  ],
+  ['id="supportTitle">Support Gleavor Icons</h2>', 'id="supportTitle">Apoie o Gleavor Icons</h2>'],
+  [
+    "<p>The icons are free and open source under the MIT license. If they save you time, a coffee helps pay for new icons and fixes.</p>",
+    "<p>Os ícones são gratuitos e de código aberto, com licença MIT. Se eles economizam o seu tempo, um café ajuda a pagar ícones novos e correções.</p>",
+  ],
+  ["</svg>Buy me a coffee</a>", "</svg>Pague um café</a>"],
+  [
+    '<p>Icon designs by Helena Zhang and Tobias Fried for <a href="https://phosphoricons.com">Phosphor Icons</a>, used under the MIT license. Gleavor Icons converts them to sharp corners and is not affiliated with or endorsed by Phosphor. You can <a href="https://github.com/sponsors/phosphor-icons">support Phosphor</a> too.</p>',
+    '<p>Desenhos dos ícones de Helena Zhang e Tobias Fried para o <a href="https://phosphoricons.com">Phosphor Icons</a>, usados sob a licença MIT. O Gleavor Icons converte os desenhos para cantos vivos e não tem ligação nem aval do Phosphor. Você também pode <a href="https://github.com/sponsors/phosphor-icons">apoiar o Phosphor</a>.</p>',
+  ],
+  ['aria-label="Pages"', 'aria-label="Páginas"'],
+  ["<h2>Navigate</h2>", "<h2>Navegar</h2>"],
+  ["Gleavor Icons is MIT licensed.</span>", "O Gleavor Icons tem licença MIT.</span>"],
+];

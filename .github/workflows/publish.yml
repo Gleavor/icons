@@ -1,0 +1,41 @@
+name: Publish to npm
+
+# Push a tag like v0.1.0 to publish both packages.
+# Uses npm trusted publishing (OIDC), so there is no npm token to store or rotate.
+# Before this works: publish the first version of each package by hand, then on
+# npmjs.com add this workflow (Gleavor/icons, publish.yml) as the Trusted Publisher
+# of @gleavor/icons and @gleavor/icons-react.
+# Trusted publishing needs npm 11.5.1 or newer, which Node 24 ships with.
+# Provenance is added automatically, but only while the repository is public.
+on:
+  push:
+    tags: ["v*"]
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 10.6.3
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          registry-url: https://registry.npmjs.org
+      - name: Build core
+        working-directory: packages/core
+        run: pnpm install --frozen-lockfile && pnpm build
+      - name: Build react
+        working-directory: packages/react
+        run: pnpm install --frozen-lockfile && pnpm assemble && pnpm build
+      # No NODE_AUTH_TOKEN here: if it is set, npm uses it instead of OIDC.
+      - name: Publish core
+        working-directory: packages/core
+        run: npm publish --access public
+      - name: Publish react
+        working-directory: packages/react
+        run: npm publish --access public

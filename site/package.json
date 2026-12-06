@@ -1,0 +1,23 @@
+{
+  "name": "gleavor-icons-site",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "data": "node build-data.mjs",
+    "dev": "vite",
+    "build": "node -e \"require('fs').rmSync('dist',{recursive:true,force:true})\" && node build-data.mjs && vite build",
+    "preview": "vite preview",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "@phosphor-icons/core": "2.1.1",
+    "vite": "6.3.5",
+    "wrangler": "4.171.0"
+  },
+  "dependencies": {
+    "@fontsource/geist": "5.3.0",
+    "@fontsource/manrope": "5.3.0",
+    "posthog-js": "1.457.10"
+  }
+}

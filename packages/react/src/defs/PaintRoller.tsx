@@ -1,0 +1,8 @@
+/* GENERATED FILE */
+import * as React from "react";
+import type { ReactElement } from "react";
+import { IconWeight } from "../lib";
+
+export default new Map<IconWeight, ReactElement>([
+["bold", <><path d="M232 84h-20V44H32v40H4v24h28v40h180v-40h16v47l-97.5 27.8-14.43 4.18L116 202v42h24v-38.95l97.5-27.85 14.43-4.18L252 158V84zm-44 40H56V68h132z"/></>],["duotone", <><path d="M208 64v72H40V56h168z" opacity=".2"/><path d="M232 88h-16V48H32v40H8v16h24v40h184v-40h16v50l-100.4 28.65-11.54 3.34L120 198v42h16v-42l100.4-28.68 11.51-3.33L248 154V88zm-32 40H48V64h152z"/></>],["fill", <><path d="M248 104v50l-.04 12.03-11.56 3.35L136 198v42h-16v-42l.04-12.03 11.56-3.35L232 154v-50h-16v40H32v-40H8V88h24V48h184v40h32z"/></>],["light", <><path d="M232 90h-18V50H34v40H10v12h24v40h180v-40h20v53.51l-1.45.41-100.4 28.68-10.07 2.92L122 198v40h12v-41.51l1.45-.41 100.4-28.68 10.07-2.92L246 154V90zm-30 38v2H46V62h156z"/></>],["regular", <><path d="M232 88h-16V48H32v40H8v16h24v40h184v-40h16v50l-100.4 28.65-11.54 3.34L120 198v42h16v-42l100.4-28.68 11.51-3.33L248 154V88zm-32 40H48V64h152z"/></>],["thin", <><path d="M232 92h-20V52H36v40H12v8h24v40h176v-40h24v57.01l-2.9.83-100.4 28.66-8.67 2.48L124 198v38h8v-41.01l2.9-.83 100.4-28.66 8.67-2.48.03-9.02V92zm-28 36v4H44V60h160z"/></>]
+]);
